@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.136605.xyz/3days.xml"
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz"
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/Heilongjiang.png" group-title="本地",黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江新闻法治" tvg-name="黑龙江新闻法治" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/Heilongjiang1.png" group-title="本地",黑龙江新闻法治
@@ -115,55 +115,57 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/Xizang.png" group-title="卫视",西藏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
-#EXTINF:-1 tvg-id="黑莓电影" tvg-name="黑莓电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/hmdy.png" group-title="NewTV",黑莓电影
+#EXTINF:-1 tvg-id="黑莓电影" tvg-name="黑莓电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/hmdy.png" group-title="数字",黑莓电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8
-#EXTINF:-1 tvg-id="黑莓动画" tvg-name="黑莓动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/hmdh.png" group-title="NewTV",黑莓动画
+#EXTINF:-1 tvg-id="黑莓动画" tvg-name="黑莓动画" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/hmdh.png" group-title="数字",黑莓动画
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225662/index.m3u8
-#EXTINF:-1 tvg-id="哒啵赛事" tvg-name="哒啵赛事" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/dbss.png" group-title="NewTV",哒啵赛事
+#EXTINF:-1 tvg-id="哒啵赛事" tvg-name="哒啵赛事" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/dbss.png" group-title="数字",哒啵赛事
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225675/index.m3u8
-#EXTINF:-1 tvg-id="超级电影" tvg-name="超级电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV23.png" group-title="NewTV",超级电影
+#EXTINF:-1 tvg-id="超级电影" tvg-name="超级电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV23.png" group-title="数字",超级电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8
-#EXTINF:-1 tvg-id="超级综艺" tvg-name="超级综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV24.png" group-title="NewTV",超级综艺
+#EXTINF:-1 tvg-id="超级综艺" tvg-name="超级综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV24.png" group-title="数字",超级综艺
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225714/index.m3u8
-#EXTINF:-1 tvg-id="超级电视剧" tvg-name="超级电视剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV25.png" group-title="NewTV",超级电视剧
+#EXTINF:-1 tvg-id="超级电视剧" tvg-name="超级电视剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV25.png" group-title="数字",超级电视剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225716/index.m3u8
-#EXTINF:-1 tvg-id="超级体育" tvg-name="超级体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV22.png" group-title="NewTV",超级体育
+#EXTINF:-1 tvg-id="超级体育" tvg-name="超级体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV22.png" group-title="数字",超级体育
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225715/index.m3u8
-#EXTINF:-1 tvg-id="动作电影" tvg-name="动作电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV03.png" group-title="NewTV",动作电影
+#EXTINF:-1 tvg-id="动作电影" tvg-name="动作电影" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV03.png" group-title="数字",动作电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225661/index.m3u8
-#EXTINF:-1 tvg-id="惊悚悬疑" tvg-name="惊悚悬疑" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV10.png" group-title="NewTV",惊悚悬疑
+#EXTINF:-1 tvg-id="惊悚悬疑" tvg-name="惊悚悬疑" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV10.png" group-title="数字",惊悚悬疑
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225665/index.m3u8
-#EXTINF:-1 tvg-id="爱情喜剧" tvg-name="爱情喜剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV17.png" group-title="NewTV",爱情喜剧
+#EXTINF:-1 tvg-id="爱情喜剧" tvg-name="爱情喜剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV17.png" group-title="数字",爱情喜剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225669/index.m3u8
-#EXTINF:-1 tvg-id="东北热剧" tvg-name="东北热剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV09.png" group-title="NewTV",东北热剧
+#EXTINF:-1 tvg-id="东北热剧" tvg-name="东北热剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV09.png" group-title="数字",东北热剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225741/index.m3u8
-#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV02.png" group-title="NewTV",军旅剧场
+#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV02.png" group-title="数字",军旅剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225676/index.m3u8
-#EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV05.png" group-title="NewTV",家庭剧场
+#EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV05.png" group-title="数字",家庭剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225677/index.m3u8
-#EXTINF:-1 tvg-id="古装剧场" tvg-name="古装剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV04.png" group-title="NewTV",古装剧场
+#EXTINF:-1 tvg-id="古装剧场" tvg-name="古装剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV04.png" group-title="数字",古装剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225663/index.m3u8
-#EXTINF:-1 tvg-id="明星大片" tvg-name="明星大片" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV12.png" group-title="NewTV",精品综合
+#EXTINF:-1 tvg-id="明星大片" tvg-name="明星大片" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV12.png" group-title="数字",精品综合
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225664/index.m3u8
-#EXTINF:-1 tvg-id="热播精选" tvg-name="热播精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV06.png" group-title="NewTV",热播精选
+#EXTINF:-1 tvg-id="热播精选" tvg-name="热播精选" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV06.png" group-title="数字",热播精选
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225671/index.m3u8
-#EXTINF:-1 tvg-id="精品大剧" tvg-name="精品大剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV19.png" group-title="NewTV",精品大剧
+#EXTINF:-1 tvg-id="精品大剧" tvg-name="精品大剧" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV19.png" group-title="数字",精品大剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225670/index.m3u8
-#EXTINF:-1 tvg-id="精品纪录" tvg-name="精品纪录" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV20.png" group-title="NewTV",精品纪录
+#EXTINF:-1 tvg-id="烽烟剧场" tvg-name="烽烟剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV20.png" group-title="数字",烽烟剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225672/index.m3u8
-#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV18.png" group-title="NewTV",精品体育
+#EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV18.png" group-title="数字",精品体育
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225674/index.m3u8
-#EXTINF:-1 tvg-id="军事评论" tvg-name="军事评论" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV01.png" group-title="NewTV",军事评论
+#EXTINF:-1 tvg-id="军事评论" tvg-name="军事评论" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV01.png" group-title="数字",军事评论
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225668/index.m3u8
-#EXTINF:-1 tvg-id="怡伴健康" tvg-name="怡伴健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV11.png" group-title="NewTV",怡伴健康
+#EXTINF:-1 tvg-id="怡伴健康" tvg-name="怡伴健康" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV11.png" group-title="数字",怡伴健康
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225673/index.m3u8
-#EXTINF:-1 tvg-id="中国功夫" tvg-name="中国功夫" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV07.png" group-title="NewTV",中国功夫
+#EXTINF:-1 tvg-id="中国功夫" tvg-name="中国功夫" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV07.png" group-title="数字",中国功夫
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index.m3u8
-#EXTINF:-1 tvg-id="农业致富" tvg-name="农业致富" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV08.png" group-title="NewTV",农业致富
+#EXTINF:-1 tvg-id="农业致富" tvg-name="农业致富" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV08.png" group-title="数字",农业致富
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225683/index.m3u8
-#EXTINF:-1 tvg-id="潮妈辣婆" tvg-name="潮妈辣婆" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV15.png" group-title="NewTV",潮妈辣婆
+#EXTINF:-1 tvg-id="潮妈辣婆" tvg-name="潮妈辣婆" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV15.png" group-title="数字",潮妈辣婆
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225685/index.m3u8
-#EXTINF:-1 tvg-id="炫舞未来" tvg-name="炫舞未来" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV16.png" group-title="NewTV",炫舞未来
+#EXTINF:-1 tvg-id="炫舞未来" tvg-name="炫舞未来" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV16.png" group-title="数字",炫舞未来
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225719/index.m3u8
-#EXTINF:-1 tvg-id="精品萌宠" tvg-name="精品萌宠" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV26.png" group-title="NewTV",精品萌宠
+#EXTINF:-1 tvg-id="精品萌宠" tvg-name="精品萌宠" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV26.png" group-title="数字",精品萌宠
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226505/index.m3u8
+#EXTINF:-1 tvg-id="精品萌宠" tvg-name="精品萌宠" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/85550424/TV/refs/heads/main/TVLogo/NewTV26.png" group-title="数字",精品萌宠
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226505/index.m3u8
